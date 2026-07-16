@@ -1,0 +1,447 @@
+/* =====================================================
+   GOOGLE FONT
+===================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =====================================================
+   BODY
+===================================================== */
+
+body{
+
+    margin:0;
+    padding:0;
+    min-height:100vh;
+
+    font-family:'Poppins',sans-serif;
+
+    background:#000;
+    color:#fff;
+
+    transition:0.4s ease;
+
+}
+
+/* =====================================================
+   BACKGROUND ICONS
+===================================================== */
+
+.bg-icons{
+
+    position:fixed;
+
+    top:35%;
+
+    left:0;
+
+    width:100%;
+
+    text-align:center;
+
+    font-size:90px;
+
+    opacity:.05;
+
+    pointer-events:none;
+
+    user-select:none;
+
+}
+
+/* =====================================================
+   MAIN CARD
+===================================================== */
+
+.main-card{
+
+    background:rgba(30,30,30,.92);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    color:white;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.60);
+
+    animation:fadeIn .8s ease;
+
+}
+
+/* =====================================================
+   FADE ANIMATION
+===================================================== */
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+/* =====================================================
+   HEADINGS
+===================================================== */
+
+h1{
+
+    font-weight:700;
+
+    text-shadow:0 0 12px rgba(255,255,255,.25);
+
+}
+
+.subtitle{
+
+    color:#cbd5e1;
+
+}
+
+/* =====================================================
+   INFO CARD
+===================================================== */
+
+.info-card{
+
+    background:#111827;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    transition:.3s;
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+.info-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 35px rgba(37,99,235,.25);
+
+}
+
+/* =====================================================
+   TEXTAREA
+===================================================== */
+
+textarea{
+
+    resize:none !important;
+
+    border-radius:15px !important;
+
+    padding:18px !important;
+
+    font-size:17px !important;
+
+    background:#111827 !important;
+
+    color:white !important;
+
+    border:1px solid #374151 !important;
+
+}
+
+textarea::placeholder{
+
+    color:#9ca3af;
+
+}
+
+/* =====================================================
+   CHARACTER COUNTER
+===================================================== */
+
+#count{
+
+    color:#cbd5e1;
+
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.btn{
+
+    border-radius:15px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* =====================================================
+   EXAMPLE BUTTONS
+===================================================== */
+
+.example-box{
+
+    margin-top:15px;
+
+}
+
+.example-btn{
+
+    border:none;
+
+    padding:10px 18px;
+
+    margin:6px;
+
+    border-radius:30px;
+
+    background:#2563eb;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.example-btn:hover{
+
+    background:#1d4ed8;
+
+    transform:scale(1.05);
+
+}
+
+/* =====================================================
+   RESULT CARD
+===================================================== */
+
+.result-card{
+
+    background:#111827;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    margin-top:30px;
+
+    border:1px solid rgba(255,255,255,.05);
+
+}
+
+/* =====================================================
+   PROGRESS BAR
+===================================================== */
+
+.progress{
+
+    height:28px;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    background:#374151;
+
+}
+
+.progress-bar{
+
+    font-weight:600;
+
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer{
+
+    color:#d1d5db;
+
+    margin-top:50px;
+
+}
+
+.footer h3{
+
+    color:#fff;
+
+    font-weight:700;
+
+}
+
+.footer small{
+
+    color:#9ca3af;
+
+}
+
+/* =====================================================
+   THEME BUTTON
+===================================================== */
+
+.theme-btn{
+
+    font-weight:600;
+
+}
+
+/* =====================================================
+   LIGHT MODE
+===================================================== */
+
+body.light{
+
+    background:#f4f7fb;
+
+    color:#111827;
+
+}
+
+body.light .main-card{
+
+    background:white;
+
+    color:#111827;
+
+}
+
+body.light .subtitle{
+
+    color:#555;
+
+}
+
+body.light .info-card{
+
+    background:#f8fafc;
+
+    color:#111827;
+
+    border:1px solid #e5e7eb;
+
+}
+
+body.light textarea{
+
+    background:white !important;
+
+    color:black !important;
+
+    border:1px solid #d1d5db !important;
+
+}
+
+body.light textarea::placeholder{
+
+    color:#6b7280;
+
+}
+
+body.light #count{
+
+    color:#555;
+
+}
+
+body.light .result-card{
+
+    background:#f8fafc;
+
+    color:#111827;
+
+    border:1px solid #e5e7eb;
+
+}
+
+body.light .progress{
+
+    background:#dbeafe;
+
+}
+
+body.light .footer{
+
+    color:#374151;
+
+}
+
+body.light .footer h3{
+
+    color:#2563eb;
+
+}
+
+body.light .footer small{
+
+    color:#6b7280;
+
+}
+
+body.light .bg-icons{
+
+    opacity:.03;
+
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:768px){
+
+.main-card{
+
+padding:25px;
+
+}
+
+h1{
+
+font-size:30px;
+
+}
+
+textarea{
+
+font-size:15px !important;
+
+}
+
+.example-btn{
+
+width:100%;
+
+}
+
+.info-card{
+
+margin-bottom:15px;
+
+}
+
+}
